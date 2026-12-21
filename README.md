@@ -2,6 +2,10 @@
 
 Landing page conceitual para a Sippu, uma cafeteria de cafés especiais, bebidas geladas e cookies. O projeto explora uma identidade visual alegre e minimalista, com azul, rosa, fotografias e adesivos da marca.
 
+## Acesse o site
+
+Confira a landing page: [sippu-site.vercel.app](https://sippu-site.vercel.app/)
+
 ## O que tem na página
 
 - Apresentação da marca e produtos favoritos.
